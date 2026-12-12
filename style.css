@@ -1,0 +1,162 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f6ef;
+    color: #26382e;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #234b3b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #e1e9df;
+}
+
+/* Main Section */
+main {
+    min-height: 75vh;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+main h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* Search Section */
+.search-section {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.search-section input {
+    padding: 12px;
+    border: 1px solid #c7d2c8;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#searchInput {
+    width: 300px;
+}
+
+#resultLimit {
+    width: 180px;
+}
+
+button {
+    background-color: #234b3b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #386b52;
+}
+
+/* Meal Cards */
+.meal-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.meal-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.meal-card h3 {
+    color: #234b3b;
+    margin-top: 15px;
+    font-size: 21px;
+}
+
+.meal-card h4 {
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.meal-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.meal-id {
+    font-weight: bold;
+    color: #386b52;
+}
+
+/* Show All Button */
+#showAllBtn {
+    display: block;
+    margin: 20px auto;
+}
+
+/* Footer */
+footer {
+    background-color: #234b3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .search-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #searchInput,
+    #resultLimit {
+        width: 100%;
+    }
+
+    .search-section button {
+        width: 100%;
+    }
+}
